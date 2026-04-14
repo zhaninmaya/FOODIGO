@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>FOODIGO - Login</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body background="FOODIGO logo.png">
+    <div class="login-container">
+        <h1>Welcome to <br>
+            <img src="FOODIGO-LOGO.png" alt="FOODIGO Logo" class="logo">
+        </h1>
+
+        <p>Discover recipes based on ingredients you already have!</p>
+
+        
+        <div id="login-form">
+            <input type="text" id="username" placeholder="Username or Email">
+            <input type="password" id="password" placeholder="Password">
+
+           
+            <button id="loginBtn">Login</button>
+
+            <p id="errorMsg" class="error-msg"></p>
+
+            <p class="toggle-text">
+                Don't have an account yet?
+                <a href="#" id="show-register">Register</a>
+            </p>
+        </div>
+
+        
+        <div id="register-form" style="display:none;">
+            <input type="text" id="reg-username" placeholder="Username">
+            <input type="email" id="reg-email" placeholder="Email">
+            <input type="password" id="reg-password" placeholder="Password">
+
+            
+            <button id="registerBtn">Register</button>
+
+            <p id="regErrorMsg" class="error-msg"></p>
+
+            <p class="text">
+                Already have an account?
+                <a href="#" id="show-login">Login</a>
+            </p>
+        </div>
+
+        <div class="social-login">
+            <p>Or login with:</p>
+            <button class="google-btn"><i class="fab fa-google"></i> Google</button>
+            <button class="facebook-btn"><i class="fab fa-facebook-f"></i> Facebook</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
